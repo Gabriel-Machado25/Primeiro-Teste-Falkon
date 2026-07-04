@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FALKON — Agência de Criadores</title>
+  <meta name="description" content="FALKON: agência autorizada que conecta criadores de conteúdo a marcas, monetização e crescimento real.">
+  <link rel="icon" type="image/png" href="falkon FAVICON.png">
+
+  <!-- Google Fonts: Space Grotesk (display) + Inter (corpo) + IBM Plex Mono (rótulos/dados) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===================================================
+       HEADER — fixo, encolhe/ganha fundo ao rolar (via JS)
+  ==================================================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#topo" class="logo" aria-label="Página inicial da FALKON">
+        <img src="Made with insMind-Captura de tela 2026-07-04 183550.png" alt="FALKON" class="logo-img">
+      </a>
+
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a href="#pilares" class="nav-link">Diferenciais</a>
+        <a href="#servicos" class="nav-link">Serviços</a>
+        <a href="#fundador" class="nav-link">Fundador</a>
+        <a href="#parceiros" class="nav-link">Parceiros</a>
+      </nav>
+
+      <a href="#contato" class="btn btn-primary btn-header">Fale com a gente</a>
+    </div>
+  </header>
+
+  <main id="topo">
+
+    <!-- ===================================================
+         HERO — headline + CTA + foto real do fundador
+    ==================================================== -->
+    <section class="hero">
+      <span class="bg-shape bg-shape--1" aria-hidden="true"></span>
+      <span class="bg-shape bg-shape--2" aria-hidden="true"></span>
+
+      <div class="hero-inner">
+
+        <div class="hero-copy">
+          <p class="eyebrow eyebrow--pulse reveal" data-reveal="1">Agência autorizada de criadores</p>
+
+          <h1 class="hero-title">
+            <span class="reveal" data-reveal="2">Voe alto,</span>
+            <span class="reveal hero-title--accent" data-reveal="3">seja FALKON.</span>
+          </h1>
+
+          <p class="hero-subtitle reveal" data-reveal="4">
+            Conectamos criadores e marcas com estratégia, conteúdo e monetização de verdade —
+            sem enrolação, sem letra miúda.
+          </p>
+
+          <div class="hero-actions reveal" data-reveal="5">
+            <a href="#contato" class="btn btn-primary btn-shine">Comece agora</a>
+            <a href="#servicos" class="btn btn-ghost">Ver serviços ↓</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" data-reveal="6">
+          <svg class="hero-blob" viewBox="0 0 400 480" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M60 90C110 20 260 -10 330 70C400 150 380 260 340 340C300 420 190 480 110 430C30 380 -10 300 10 210C25 150 20 150 60 90Z" fill="url(#blobGradient)"/>
+            <defs>
+              <linearGradient id="blobGradient" x1="0" y1="0" x2="400" y2="480" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#FF6A1A"/>
+                <stop offset="1" stop-color="#1C1712"/>
+              </linearGradient>
+            </defs>
+          </svg>
+          <img src="celular.png" alt="Celular com demonstração do serviço" class="hero-photo">
+          <span class="badge badge--float badge-1">+5.000 criadores monetizados</span>
+          <span class="badge badge--float badge-2">Suporte à monetização</span>
+          <span class="badge badge--float badge-3">Recrutamento de talentos</span>
+        </div>
+
+      </div>
+
+      <svg class="wave-divider" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,60 C 360,140 1080,-20 1440,60 L1440,120 L0,120 Z" fill="var(--color-ink)"/>
+      </svg>
+    </section>
+
+    <!-- ===================================================
+         PILARES — substitui a antiga grade de talentos.
+         Copy comercial direto, ícones com micro-interação.
+    ==================================================== -->
+    <section class="pillars" id="pilares">
+      <div class="section-inner">
+        <p class="eyebrow eyebrow--dark scroll-reveal">Por que FALKON</p>
+        <h2 class="section-title scroll-reveal">Como impulsionamos o seu negócio</h2>
+
+        <div class="pillar-grid">
+
+          <!-- EDITAR: ajuste o copy de cada pilar conforme o posicionamento real do cliente -->
+          <article class="pillar scroll-reveal">
+            <div class="pillar-icon">⚡</div>
+            <h3>Resultado rápido<span class="underline-grow"></span></h3>
+            <p>Estratégia enxuta, sem enrolação: sua campanha no ar em dias, não em meses.</p>
+          </article>
+
+          <article class="pillar scroll-reveal">
+            <div class="pillar-icon">🎯</div>
+            <h3>Precisão de dados<span class="underline-grow"></span></h3>
+            <p>Decisões guiadas por número real de audiência, não achismo de agência.</p>
+          </article>
+
+          <article class="pillar scroll-reveal">
+            <div class="pillar-icon">🤝</div>
+            <h3>Parceria de verdade<span class="underline-grow"></span></h3>
+            <p>Você fala direto com quem executa — sem intermediário, sem enrolação.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================
+         SERVIÇOS — cards com revelação em cascata + tilt no hover
+    ==================================================== -->
+    <section class="services" id="servicos">
+      <span class="bg-shape bg-shape--3" aria-hidden="true"></span>
+
+      <div class="section-inner">
+        <p class="eyebrow eyebrow--dark scroll-reveal">O que fazemos</p>
+        <h2 class="section-title scroll-reveal">Soluções para quem cria e para quem investe em criadores</h2>
+
+        <div class="card-grid">
+          <article class="card" data-tilt>
+            <div class="card-icon card-icon--pulse">↗</div>
+            <h3>Recrutamento de criadores</h3>
+            <p>Selecionamos e preparamos talentos prontos para performar em campanhas.</p>
+          </article>
+
+          <article class="card" data-tilt>
+            <div class="card-icon card-icon--pulse">$</div>
+            <h3>Suporte à monetização</h3>
+            <p>Acompanhamento próximo para transformar audiência em renda recorrente.</p>
+          </article>
+
+          <article class="card" data-tilt>
+            <div class="card-icon card-icon--pulse">◎</div>
+            <h3>Gestão de campanhas</h3>
+            <p>Planejamos, executamos e medimos resultados de ponta a ponta.</p>
+          </article>
+
+          <article class="card" data-tilt>
+            <div class="card-icon card-icon--pulse">✦</div>
+            <h3>Conteúdo & criatividade</h3>
+            <p>Direção criativa alinhada ao que cada plataforma pede para performar.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================
+         FUNDADOR — seção de autoridade. Moldura geométrica
+         que reage ao mouse (JS) + parallax de fundo (GSAP).
+    ==================================================== -->
+    <section class="founder" id="fundador">
+      <!-- Camada de fundo que se move mais devagar que o resto ao rolar
+           a página (parallax) — controlada via GSAP no script.js -->
+      <div class="founder-parallax-bg" data-parallax aria-hidden="true"></div>
+
+      <div class="section-inner founder-inner">
+
+        <!-- EDITAR: troque assets/kadu-founder.png pela nova foto em alta
+             qualidade quando ela estiver disponível -->
+        <div class="founder-frame" id="founderFrame">
+          <span class="founder-frame-deco"></span>
+          <img src="kadu-founder.png" alt="Fundador da FALKON" class="founder-photo">
+        </div>
+
+        <div class="founder-copy">
+          <p class="eyebrow eyebrow--dark scroll-reveal">Quem está por trás</p>
+          <h2 class="section-title scroll-reveal">Visão, autoridade e os bastidores da FALKON</h2>
+          <p class="scroll-reveal">
+            Depois de anos dentro do universo de criadores, entendi que o que falta no mercado
+            não é talento — é estrutura. A FALKON nasceu para ser essa estrutura: a ponte séria
+            entre quem cria e quem quer resultado de verdade.
+          </p>
+          <p class="founder-quote scroll-reveal">"Agência boa não promete alcance. Entrega monetização."</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===================================================
+         AUTORIDADE — esteira infinita de logos (Marquee)
+    ==================================================== -->
+    <section class="partners" id="parceiros">
+      <p class="eyebrow eyebrow--dark partners-title scroll-reveal">Marcas que confiam</p>
+
+      <div class="marquee">
+        <!-- EDITAR: ajuste a lista conforme parceiros reais confirmados -->
+        <div class="marquee-track">
+          <span class="chip chip--tiktok">♪ TikTok</span>
+          <span class="chip chip--kwai">▶ Kwai</span>
+          <span>Mercado Pago</span><span>AliExpress</span><span>Sebrae</span>
+          <span>Will Bank</span><span>Serasa Experian</span><span>Azgo</span>
+          <!-- duplicado exato para o loop infinito ficar perfeito -->
+          <span class="chip chip--tiktok">♪ TikTok</span>
+          <span class="chip chip--kwai">▶ Kwai</span>
+          <span>Mercado Pago</span><span>AliExpress</span><span>Sebrae</span>
+          <span>Will Bank</span><span>Serasa Experian</span><span>Azgo</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================
+         CONVERSÃO FINAL — formulário de contato
+    ==================================================== -->
+    <section class="cta-final" id="contato">
+      <span class="bg-shape bg-shape--4" aria-hidden="true"></span>
+
+      <div class="section-inner cta-final-inner">
+        <div class="cta-copy">
+          <h2 class="section-title section-title--light scroll-reveal">Pronto para voar alto?</h2>
+          <p>Conta pra gente o que você precisa. Respondemos em até 1 dia útil.</p>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <div class="field">
+            <input type="text" id="nome" name="nome" required placeholder=" ">
+            <label for="nome">Seu nome</label>
+          </div>
+          <div class="field">
+            <input type="email" id="email" name="email" required placeholder=" ">
+            <label for="email">Seu e-mail</label>
+          </div>
+          <div class="field">
+            <textarea id="mensagem" name="mensagem" rows="3" required placeholder=" "></textarea>
+            <label for="mensagem">Como podemos ajudar?</label>
+          </div>
+          <button type="submit" class="btn btn-primary btn-shine">Enviar mensagem</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================================================
+       WIDGET DE WHATSAPP — botão flutuante + pop-up de chat.
+       Fica fora do <main> de propósito: é um elemento fixo na
+       tela, não faz parte do fluxo normal da página.
+  ==================================================== -->
+  <div class="whatsapp-widget">
+
+    <!-- Pop-up de chat: começa escondido (classe .is-visible
+         controla isso) e é mostrado/escondido via script.js -->
+    <div class="whatsapp-popup" id="whatsappPopup">
+      <button class="whatsapp-popup-close" id="whatsappClose" aria-label="Fechar mensagem">✕</button>
+
+      <div class="whatsapp-popup-header">
+        <!-- Avatar genérico em SVG (placeholder). EDITAR: trocar
+             por <img src="assets/avatar-suporte.jpg"> quando tiver
+             uma foto real do atendimento. -->
+        <span class="whatsapp-avatar">
+          <svg viewBox="0 0 40 40" width="40" height="40" aria-hidden="true">
+            <circle cx="20" cy="20" r="20" fill="#1C1712"/>
+            <circle cx="20" cy="16" r="6.5" fill="#FFFBF3"/>
+            <path d="M6 36c2-8 8-12 14-12s12 4 14 12" fill="#FFFBF3"/>
+          </svg>
+          <span class="whatsapp-online" aria-hidden="true"></span>
+        </span>
+        <div>
+          <strong>FALKON</strong>
+          <span class="whatsapp-status">Online agora</span>
+        </div>
+      </div>
+
+      <p class="whatsapp-message">Olá! Como podemos ajudar a impulsionar o seu perfil hoje? 🚀</p>
+
+      <!-- EDITAR: troque o número pelo WhatsApp real do cliente -->
+      <a href="https://wa.me/5588999999999?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20quero%20saber%20mais!"
+         class="btn btn-primary whatsapp-cta" target="_blank" rel="noopener">
+        Iniciar conversa
+      </a>
+    </div>
+
+    <!-- Botão redondo sempre visível: abre/fecha o pop-up ao clicar -->
+    <button class="whatsapp-toggle" id="whatsappToggle" aria-label="Abrir chat do WhatsApp">
+      <svg viewBox="0 0 32 32" width="26" height="26" fill="#fff" aria-hidden="true">
+        <path d="M16.02 3C9.4 3 4 8.4 4 15.02c0 2.5.7 4.8 1.9 6.8L4 29l7.4-1.9c1.9 1 4.1 1.6 6.6 1.6 6.6 0 12-5.4 12-12.02C30 8.4 24.6 3 16.02 3zm7.2 17.2c-.3.9-1.7 1.6-2.4 1.7-.6.1-1.4.1-2.2-.1-.5-.2-1.2-.4-2-.8-3.6-1.6-6-5.2-6.2-5.5-.2-.3-1.5-2-1.5-3.8 0-1.8 1-2.7 1.3-3 .3-.3.7-.4 1-.4h.7c.2 0 .5 0 .8.6.3.7 1 2.4 1.1 2.6.1.2.2.4 0 .7-.1.3-.2.4-.4.6-.2.2-.4.5-.6.7-.2.2-.4.4-.2.8.2.4 1 1.6 2.1 2.6 1.4 1.3 2.6 1.7 3 1.9.4.2.6.1.8-.1.2-.2.9-1 1.1-1.4.2-.4.5-.3.8-.2.3.1 2 1 2.4 1.1.4.2.6.3.7.4.1.2.1.9-.2 1.8z" fill="#fff"/>
+      </svg>
+    </button>
+
+  </div>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 FALKON. Todos os direitos reservados.</p>
+  </footer>
+
+  <!-- GSAP + ScrollTrigger via CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
